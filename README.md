@@ -61,7 +61,6 @@ The system includes appointment validation rules:
 - SQL Server
 - SQL Server Management Studio
 
-## How to Run
 
 ## How to Run
 
