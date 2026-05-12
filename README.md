@@ -1,4 +1,4 @@
-# ClinicAppointmentManagementSystem
+# Clinic Appointment Management System
 
 This project is a web-based clinic appointment management system developed using ASP.NET Web Forms, C#, and SQL Server.
 
